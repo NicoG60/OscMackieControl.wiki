@@ -3,7 +3,7 @@ Avant toute chose, le logiciel n'intègre pas encore la possibilité de créer d
 Il s'agit d'une application portable, pas besoin de l'installer, juste de lancer l'exécutable depuis n'importe quelle support (clé usb, disque dur, etc...). Attention cependant, su windows, tous les fichiers joint à côté de l'exècutable (dll et compagnie) sont nécessaire au bon fonctionnement du programme.
 
 ## Sur Windows
-Téléchargez ensuite le programme de Tobias Erichsen, [loopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html), pour créer des ports midi virtuels.
+Téléchargez le programme de Tobias Erichsen, [loopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html), pour créer des ports midi virtuels.
 
 ## Sur Mac OS
 Lancez la configuration Audio et Midi et activez le gestionnaire IAC qui permet de créer des ports midi virtuels.
