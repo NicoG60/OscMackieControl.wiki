@@ -1,4 +1,6 @@
 # Surface controls to OSC
+The OSC charts is designed to works with TouchOSC mobile App (but any other OSC app or hardware can work with).
+The label addresses are for send the right function label for the right audio software, following the Lexan Overlays labels.
     +-----------------------------+--------------------------------+-----------------------------+    
     |           CONTROL           |           OSC ADDRESS          |            VALUE            |    
     +-----------------------------+--------------------------------+-----------------------------+    
@@ -137,7 +139,7 @@
     |                             |                                |                             |    
     | Save btn                    |  /Save                         |  Pressed : 1 / Released : 0 |    
     |                             |                                |                             |    
-    | Save led                    |  / ledSave                     |  On : 1 / Off : 0           |    
+    | Save led                    |  /ledSave                      |  On : 1 / Off : 0           |    
     |                             |                                |                             |    
     | Undo btn                    |  /Undo                         |  Pressed : 1 / Released : 0 |    
     |                             |                                |                             |    
@@ -220,8 +222,12 @@
     | Right led                   |  /ledRight                     |  On : 1 / Off : 0           |    
     |                             |                                |                             |    
     | Scrub wheel                 |  /Jog                          |  CW : 0 / CCW : 1           |    
-    |                             |                                |                             |    
-    | Labels                      |  OSC Address                   |   /                         |    
+    |                             |                                |                             | 
+    +-----------------------------+--------------------------------+-----------------------------+    
+
+    +-----------------------------+--------------------------------+-----------------------------+       
+    |          LABELS             |          OSC Address           |             /               |    
+    +-----------------------------+--------------------------------+-----------------------------+    
     |                             |                                |                             |    
     | VPOT Assign                 |  /labelVPOTAssign              |                             |    
     |                             |                                |                             |    
@@ -231,19 +237,19 @@
     |                             |                                |                             |    
     | Send                        |  /labelSend                    |                             |    
     |                             |                                |                             |    
-    | Pan                         |   /labelPan                    |                             |    
+    | Pan                         |  /labelPan                     |                             |    
     |                             |                                |                             |    
-    | Plugin / labelPlugin        |                                |                             |    
+    | Plugin                      |  /labelPlugin                  |                             |    
     |                             |                                |                             |    
-    | EQ                          |   /labelEQ                     |                             |    
+    | EQ                          |  /labelEQ                      |                             |    
     |                             |                                |                             |    
-    | Intrument / labelInstrument |                                |                             |    
+    | Intrument                   |  /labelInstrument              |                             |    
     |                             |                                |                             |    
-    | Name / Value                |  /labelNameValue1 /labelNameVa |                             |    
-    |                             | lue2                           |                             |    
+    | Name / Value                |  /labelNameValue1              |                             |
+    |                             |  /labelNameValue2              |                             |    
     |                             |                                |                             |    
-    | Smpte / Beats               |  /labelSmpteBeats1 /labelSmpte |                             |    
-    |                             | Beats2                         |                             |    
+    | Smpte / Beats               |  /labelSmpteBeats1             |                             |    
+    |                             |  /labelSmpteBeats2             |                             |    
     |                             |                                |                             |    
     | Flip                        |  /labelFlip                    |                             |    
     |                             |                                |                             |    
@@ -269,16 +275,16 @@
     |                             |                                |                             |    
     | Global View                 |  /labelGlobalView              |                             |    
     |                             |                                |                             |    
-    | MIDI Tracks                 |  /labelMidiTracks1 /labelMidiT |                             |    
-    |                             | racks2                         |                             |    
+    | MIDI Tracks                 |  /labelMidiTracks1             |                             |    
+    |                             |  /labelMidiTracks2             |                             |    
     |                             |                                |                             |    
     | Inputs                      |  /labelInputs                  |                             |    
     |                             |                                |                             |    
-    | Audio Tracks                |  /labelAudioTracks1 /labelAudi |                             |    
-    |                             | oTracks2                       |                             |    
+    | Audio Tracks                |  /labelAudioTracks1            |                             |    
+    |                             |  /labelAudioTracks2            |                             |    
     |                             |                                |                             |    
-    | Audio Instrument            |  /labelAudioInstrument1 /label |                             |    
-    |                             | AudioInstrument2               |                             |    
+    | Audio Instrument            |  /labelAudioInstrument1        |                             |    
+    |                             |  /labelAudioInstrument2        |                             |    
     |                             |                                |                             |    
     | Aux                         |  /labelAux                     |                             |    
     |                             |                                |                             |    
@@ -338,3 +344,5 @@
     |                             |                                |                             |    
     | Solo                        |  /labelSolo                    |                             |    
     +-----------------------------+--------------------------------+-----------------------------+    
+# Surface control to midi
+This part is related in the pdf written by myself, in the doc folder of the repository.
