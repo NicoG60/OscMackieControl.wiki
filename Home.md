@@ -1,11 +1,11 @@
-# Bienvenue
-Bienvenue sur le Wiki de OscMackieControl.
+# Welcom
+Welcome on the OscMackieControl Wiki.
 
-## Qu'est-ce que OscMackieControl
-C'est un petit logiciel Windows / Mac OS permettant de traduire l'implémentation midi obscure du Protocol Mackie Control (utilisé par bon nombre de surfaces de contrôle de station audio) vers le libre et séduisant protocole OSC.
+## What is it?
+It is a small Windows / Mac OS software. It translate the midi implementation of Mackie Control Protocol to a clear OSC charts.
 
-## Avec quoi est-ce compatible.
-Théoriquement, avec tous les logiciels audio compatible avec les surface Mackie Control : 
+## Compatible with what?
+Technically with any audio software compatible with Mackie Control surface : 
 + Logic Studio / Express
 + Final Cut Pro
 + Pro Tools HD / LE / MP
