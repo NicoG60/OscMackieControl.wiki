@@ -1,6 +1,7 @@
 # Surface controls to OSC
 The OSC charts is designed to works with TouchOSC mobile App (but any other OSC app or hardware can work with).
 The label addresses are for send the right function label for the right audio software, following the Lexan Overlays labels.
+
     +-----------------------------+--------------------------------+-----------------------------+    
     |           CONTROL           |           OSC ADDRESS          |            VALUE            |    
     +-----------------------------+--------------------------------+-----------------------------+    
@@ -344,5 +345,6 @@ The label addresses are for send the right function label for the right audio so
     |                             |                                |                             |    
     | Solo                        |  /labelSolo                    |                             |    
     +-----------------------------+--------------------------------+-----------------------------+    
+
 # Surface control to midi
 This part is related in the pdf written by myself, in the doc folder of the repository.
