@@ -1,4 +1,4 @@
-# Welcom
+# Welcome
 Welcome on the OscMackieControl Wiki.
 
 ## What is it?
