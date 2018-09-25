@@ -1,6 +1,6 @@
 # Installation note
-The software is not able to create virtual midi ports. You will have to create yours, I will explain how to do that below.
-It is a portable app, no need to be installed, just launched from any support you want. Beware of the windows package, it needs all files wich are on the same emplacement (dll libraries and others...). Mac app bundle contains every files it needs.
+The software is not able to create virtual midi ports. You will have to create them yourself, I will explain how to do that below.
+It is a portable app, no need to install it, just launch it from any support you want. Beware of the windows package, all files must be in the same folder (dll libraries and others...). Mac app bundle contains every files it needs.
 
 ## On Windows
 Downloads the Tobias Erichsen's software, [loopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html), to create virtual midi ports.
@@ -10,8 +10,8 @@ Simply launch Audio MIDI Setup and activate IAC Driver to create virtual midi po
 
 ## Configuration
 In both cases, create 2 virtual ports : 
-+ the first will send datas from DAW to OSC
-+ the second will send datas from OSC to DAW
++ the first will send datas from DAW to OSC, name it for example "DAW->OSC"
++ the second will send datas from OSC to DAW, name it "OSC->DAW"
 
 Configure your DAW as if you had Mackie Control surface plugged on you computer and use the freshly created virtual ports (OSC->DAW on input, DAW->OSC on output)
 
