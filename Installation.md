@@ -15,4 +15,4 @@ In both cases, create 2 virtual ports :
 
 Configure your DAW as if you had Mackie Control surface plugged on you computer and use the freshly created virtual ports (OSC->DAW on input, DAW->OSC on output)
 
-Launch OscMackieControl, configure corresponding midi ports : **/!\ the opposite of DAW config, DAW-OSC input, OSC->DAW output /!\**, Configure IP and network ports for OSC.
+Launch OscMackieControl, configure corresponding midi ports : ** /!\ the opposite of DAW config, DAW-OSC input, OSC->DAW output /!\ **, Configure IP and network ports for OSC.
