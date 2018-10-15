@@ -2,7 +2,7 @@
 Welcome on the OscMackieControl Wiki.
 
 ## What is it?
-It is a small Windows / Mac OS software. It translate the midi implementation of Mackie Control Protocol to a clear OSC charts.
+It is a small Windows / Mac OS software. It translate the midi implementation of Mackie Control Protocol to OSC.
 
 ## Compatible with what?
 Technically with any audio software compatible with Mackie Control surface : 
@@ -12,6 +12,7 @@ Technically with any audio software compatible with Mackie Control surface :
 + Cubase / Nuendo
 + Ableton Live
 + Reason
++ Reaper
 + Digital Performer
 + Mackie Tracktion
 + Adobe Audition
