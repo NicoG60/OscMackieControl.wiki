@@ -43,7 +43,7 @@ The label addresses are for send the right function label for the right audio so
     |                             |                                |                             |    
     | Sel leds                    |  /ledSEL1 to /ledSEL8          |  On : 1 / Off : 0           |    
     |                             |                                |                             |    
-    | Faders                      |  /fader1 to /fader9            |  from 0 to 16838            |    
+    | Faders                      |  /Fader1 to /Fader9            |  from 0 to 16838            |    
     |                             |                                |                             |    
     | Vu Meters                   |  /ledX1 to /ledX12 (X = chan 1 |  On : 1 / Off : 0           |    
     |                             |  to 8)                         |                             |    
